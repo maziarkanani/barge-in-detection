@@ -1,0 +1,366 @@
+{
+  "thresholds": {
+    "residual": 2.224365472793579,
+    "mic": 0.9773383140563965,
+    "duplex": 0.9735192656517029
+  },
+  "calibration_budget": 2.0,
+  "repeats": 8,
+  "residual": {
+    "calibration": {
+      "stops": 11,
+      "minutes": 5.754,
+      "per_minute": 1.912
+    },
+    "echo_only": {
+      "stops": 21,
+      "minutes": 7.418,
+      "per_minute": 2.831
+    },
+    "original_recordings": {
+      "auc": 0.7675,
+      "echo_flagged": 10,
+      "overlap_flagged": 26,
+      "per_class": 40
+    },
+    "inserted": {
+      "overall": {
+        "n": 1600,
+        "detected": 133,
+        "early": 70,
+        "recall": 0.0831,
+        "median_ms": 120.0
+      },
+      "by_db": {
+        "-10": {
+          "n": 320,
+          "detected": 9,
+          "early": 14,
+          "recall": 0.0281,
+          "median_ms": 140.0
+        },
+        "-5": {
+          "n": 320,
+          "detected": 15,
+          "early": 14,
+          "recall": 0.0469,
+          "median_ms": 140.0
+        },
+        "0": {
+          "n": 320,
+          "detected": 23,
+          "early": 14,
+          "recall": 0.0719,
+          "median_ms": 120.0
+        },
+        "5": {
+          "n": 320,
+          "detected": 34,
+          "early": 14,
+          "recall": 0.1062,
+          "median_ms": 110.0
+        },
+        "10": {
+          "n": 320,
+          "detected": 52,
+          "early": 14,
+          "recall": 0.1625,
+          "median_ms": 105.0
+        }
+      },
+      "moving": {
+        "n": 800,
+        "detected": 71,
+        "early": 35,
+        "recall": 0.0887,
+        "median_ms": 110.0
+      },
+      "stationary": {
+        "n": 800,
+        "detected": 62,
+        "early": 35,
+        "recall": 0.0775,
+        "median_ms": 120.0
+      }
+    }
+  },
+  "mic": {
+    "calibration": {
+      "stops": 11,
+      "minutes": 5.754,
+      "per_minute": 1.912
+    },
+    "echo_only": {
+      "stops": 24,
+      "minutes": 7.418,
+      "per_minute": 3.235
+    },
+    "original_recordings": {
+      "auc": 0.8706,
+      "echo_flagged": 10,
+      "overlap_flagged": 37,
+      "per_class": 40
+    },
+    "inserted": {
+      "overall": {
+        "n": 1600,
+        "detected": 528,
+        "early": 80,
+        "recall": 0.33,
+        "median_ms": 140.0
+      },
+      "by_db": {
+        "-10": {
+          "n": 320,
+          "detected": 33,
+          "early": 16,
+          "recall": 0.1031,
+          "median_ms": 160.0
+        },
+        "-5": {
+          "n": 320,
+          "detected": 78,
+          "early": 16,
+          "recall": 0.2437,
+          "median_ms": 155.0
+        },
+        "0": {
+          "n": 320,
+          "detected": 117,
+          "early": 16,
+          "recall": 0.3656,
+          "median_ms": 150.0
+        },
+        "5": {
+          "n": 320,
+          "detected": 138,
+          "early": 16,
+          "recall": 0.4313,
+          "median_ms": 130.0
+        },
+        "10": {
+          "n": 320,
+          "detected": 162,
+          "early": 16,
+          "recall": 0.5062,
+          "median_ms": 130.0
+        }
+      },
+      "moving": {
+        "n": 800,
+        "detected": 277,
+        "early": 25,
+        "recall": 0.3463,
+        "median_ms": 130.0
+      },
+      "stationary": {
+        "n": 800,
+        "detected": 251,
+        "early": 55,
+        "recall": 0.3137,
+        "median_ms": 150.0
+      }
+    }
+  },
+  "duplex": {
+    "calibration": {
+      "stops": 11,
+      "minutes": 5.754,
+      "per_minute": 1.912
+    },
+    "echo_only": {
+      "stops": 17,
+      "minutes": 7.418,
+      "per_minute": 2.292
+    },
+    "original_recordings": {
+      "auc": 0.9444,
+      "echo_flagged": 10,
+      "overlap_flagged": 39,
+      "per_class": 40
+    },
+    "inserted": {
+      "overall": {
+        "n": 1600,
+        "detected": 790,
+        "early": 25,
+        "recall": 0.4938,
+        "median_ms": 130.0
+      },
+      "by_db": {
+        "-10": {
+          "n": 320,
+          "detected": 66,
+          "early": 5,
+          "recall": 0.2062,
+          "median_ms": 155.0
+        },
+        "-5": {
+          "n": 320,
+          "detected": 119,
+          "early": 5,
+          "recall": 0.3719,
+          "median_ms": 150.0
+        },
+        "0": {
+          "n": 320,
+          "detected": 171,
+          "early": 5,
+          "recall": 0.5344,
+          "median_ms": 130.0
+        },
+        "5": {
+          "n": 320,
+          "detected": 205,
+          "early": 5,
+          "recall": 0.6406,
+          "median_ms": 120.0
+        },
+        "10": {
+          "n": 320,
+          "detected": 229,
+          "early": 5,
+          "recall": 0.7156,
+          "median_ms": 120.0
+        }
+      },
+      "moving": {
+        "n": 800,
+        "detected": 381,
+        "early": 20,
+        "recall": 0.4763,
+        "median_ms": 120.0
+      },
+      "stationary": {
+        "n": 800,
+        "detected": 409,
+        "early": 5,
+        "recall": 0.5112,
+        "median_ms": 130.0
+      }
+    }
+  },
+  "sweep": {
+    "residual": [
+      {
+        "budget": 0.25,
+        "cutoff": 3.1320855617523193,
+        "false_per_min": 0.539,
+        "recall": 0.0094
+      },
+      {
+        "budget": 0.5,
+        "cutoff": 2.8220837116241455,
+        "false_per_min": 0.539,
+        "recall": 0.0256
+      },
+      {
+        "budget": 1,
+        "cutoff": 2.525970458984375,
+        "false_per_min": 0.944,
+        "recall": 0.0481
+      },
+      {
+        "budget": 2,
+        "cutoff": 2.224365472793579,
+        "false_per_min": 2.831,
+        "recall": 0.0831
+      },
+      {
+        "budget": 4,
+        "cutoff": 1.978462815284729,
+        "false_per_min": 5.662,
+        "recall": 0.1156
+      },
+      {
+        "budget": 8,
+        "cutoff": 1.6680091619491577,
+        "false_per_min": 12.402,
+        "recall": 0.1713
+      }
+    ],
+    "mic": [
+      {
+        "budget": 0.25,
+        "cutoff": 0.9946833252906799,
+        "false_per_min": 1.213,
+        "recall": 0.1025
+      },
+      {
+        "budget": 0.5,
+        "cutoff": 0.9932680726051331,
+        "false_per_min": 1.348,
+        "recall": 0.1325
+      },
+      {
+        "budget": 1,
+        "cutoff": 0.9884082674980164,
+        "false_per_min": 2.292,
+        "recall": 0.2156
+      },
+      {
+        "budget": 2,
+        "cutoff": 0.9773383140563965,
+        "false_per_min": 3.235,
+        "recall": 0.33
+      },
+      {
+        "budget": 4,
+        "cutoff": 0.9599694013595581,
+        "false_per_min": 4.718,
+        "recall": 0.4025
+      },
+      {
+        "budget": 8,
+        "cutoff": 0.909384548664093,
+        "false_per_min": 7.414,
+        "recall": 0.4988
+      }
+    ],
+    "duplex": [
+      {
+        "budget": 0.25,
+        "cutoff": 0.9970596432685852,
+        "false_per_min": 0.135,
+        "recall": 0.1113
+      },
+      {
+        "budget": 0.5,
+        "cutoff": 0.9928935170173645,
+        "false_per_min": 0.539,
+        "recall": 0.2406
+      },
+      {
+        "budget": 1,
+        "cutoff": 0.9860019683837891,
+        "false_per_min": 1.078,
+        "recall": 0.3581
+      },
+      {
+        "budget": 2,
+        "cutoff": 0.9735192656517029,
+        "false_per_min": 2.292,
+        "recall": 0.4938
+      },
+      {
+        "budget": 4,
+        "cutoff": 0.9437496066093445,
+        "false_per_min": 4.179,
+        "recall": 0.5988
+      },
+      {
+        "budget": 8,
+        "cutoff": 0.8847163319587708,
+        "false_per_min": 8.223,
+        "recall": 0.6512
+      }
+    ]
+  },
+  "paired": {
+    "duplex_minus_mic": 0.1638,
+    "ci95": [
+      0.1181,
+      0.2119
+    ]
+  }
+}

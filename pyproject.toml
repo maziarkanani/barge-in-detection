@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bargein-detection"
+version = "0.1.0"
+description = "Causal detection of local speech during loudspeaker playback"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "scipy>=1.10", "onnxruntime>=1.20"]
+
+[project.optional-dependencies]
+research = ["torch>=2.1", "onnx>=1.17", "matplotlib>=3.7"]
+dev = ["pytest>=7", "ruff>=0.9"]
+
+[project.scripts]
+bargein = "bargein.__main__:main"
+
+[tool.setuptools]
+packages = ["bargein"]
+
+[tool.setuptools.package-data]
+bargein = ["assets/*.tsv", "assets/*.json", "assets/*.onnx"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "B", "UP"]

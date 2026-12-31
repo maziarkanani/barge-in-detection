@@ -1,0 +1,26 @@
+{
+  "sessions": 80,
+  "aec_files": 400,
+  "distinct_waveforms": 399,
+  "fit": {
+    "sessions": 44,
+    "pairs": 88,
+    "seconds": 1025.33,
+    "eligible_words": 4566,
+    "eligible_speakers": 1022
+  },
+  "calibration": {
+    "sessions": 16,
+    "pairs": 32,
+    "seconds": 361.26,
+    "eligible_words": 1509,
+    "eligible_speakers": 325
+  },
+  "test": {
+    "sessions": 20,
+    "pairs": 80,
+    "seconds": 927.65,
+    "eligible_words": 1773,
+    "eligible_speakers": 398
+  }
+}

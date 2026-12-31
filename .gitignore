@@ -1,0 +1,13 @@
+data/
+runs/
+__pycache__/
+*.egg-info/
+*.wav
+*.zip
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+.DS_Store
+build/
+dist/

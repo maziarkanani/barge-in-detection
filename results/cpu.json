@@ -1,0 +1,15 @@
+{
+  "python": "3.11.7",
+  "platform": "Darwin",
+  "machine": "arm64",
+  "onnxruntime": "1.20.1",
+  "threads": 1,
+  "calls": 10,
+  "frames": 11631,
+  "frame_ms": 10,
+  "p50_ms": 0.2262,
+  "p95_ms": 0.2338,
+  "p99_ms": 0.2515,
+  "rtf": 0.02248,
+  "overruns": 0
+}

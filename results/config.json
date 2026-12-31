@@ -1,0 +1,8 @@
+{
+  "seed": 13,
+  "scenes": 3072,
+  "epochs": 15,
+  "torch": "2.1.2",
+  "numpy": "1.26.4",
+  "threads": 2
+}
